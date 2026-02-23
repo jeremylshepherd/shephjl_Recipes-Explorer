@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="shephjl_Recipes-Explorer" mvid="143e4be959a144adb3ef908d2bd9bb6e">
+  <java-to-managed>
+    <entry java-name="crc64505d80906693a593/MainActivity" managed-name="shephjl_Recipes_Explorer.MainActivity, shephjl_Recipes-Explorer" managed-type-token-id="33554440" />
+    <entry java-name="crc64505d80906693a593/MainApplication" managed-name="shephjl_Recipes_Explorer.MainApplication, shephjl_Recipes-Explorer" managed-type-token-id="33554441" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64505d80906693a593/MainActivity" managed-name="shephjl_Recipes_Explorer.MainActivity, shephjl_Recipes-Explorer" managed-type-token-id="33554440" />
+    <entry java-name="crc64505d80906693a593/MainApplication" managed-name="shephjl_Recipes_Explorer.MainApplication, shephjl_Recipes-Explorer" managed-type-token-id="33554441" />
+  </managed-to-java>
+</api>

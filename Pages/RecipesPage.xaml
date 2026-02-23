@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="shephjl_Recipes_Explorer.Pages.RecipesPage">
+
+    <Grid RowDefinitions="Auto,*"
+          Padding="10">
+
+        <!-- Header -->
+        <Grid Grid.Row="0" ColumnDefinitions="*,Auto">
+            <Label Grid.Column="0"
+                   Text="Recipes"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Start"
+                   Margin="0,10,0,20"/>
+            <Button Grid.Column="1"
+                    Text="Add Recipe"
+                    BackgroundColor="White"
+                    TextColor="Black"
+                    BorderWidth="1"
+                    BorderColor="DimGray"
+                    Clicked="OnAddRecipeClicked"
+                    VerticalOptions="Center"/>
+        </Grid>
+
+        <!-- Recipes Collection -->
+        <CollectionView Grid.Row="1"
+                        ItemsSource="{Binding Recipes}"
+                        SelectionMode="None">
+
+            <CollectionView.ItemsLayout>
+                <GridItemsLayout Orientation="Vertical"
+                                 Span="2"
+                                 HorizontalItemSpacing="10"
+                                 VerticalItemSpacing="10"/>
+            </CollectionView.ItemsLayout>
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame CornerRadius="10"
+                           HasShadow="True"
+                           Padding="0"
+                           HeightRequest="200">
+                        <Frame.GestureRecognizers>
+                            <TapGestureRecognizer 
+                                Tapped="OnRecipeTapped"
+                                CommandParameter="{Binding .}"/>
+                        </Frame.GestureRecognizers>
+                        
+                        <Grid RowDefinitions="*,Auto">
+
+                            <!-- Recipe Image -->
+                            <Image Grid.Row="0"
+                                   Source="{Binding Image}"
+                                   Aspect="AspectFill"/>
+
+                            <!-- Recipe Name Overlay -->
+                            <Frame Grid.Row="1"
+                                   BackgroundColor="#D0000000"
+                                   Padding="10,8"
+                                   CornerRadius="0"
+                                   HasShadow="False"
+                                   InputTransparent="True">
+                                <Label Text="{Binding Name}"
+                                       TextColor="White"
+                                       FontSize="14"
+                                       FontAttributes="Bold"
+                                       LineBreakMode="TailTruncation"
+                                       MaxLines="2"
+                                       HorizontalTextAlignment="Center"/>
+                            </Frame>
+                        </Grid>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+
+        </CollectionView>
+
+    </Grid>
+</ContentPage>

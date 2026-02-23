@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="shephjl_Recipes_Explorer.Pages.AddRecipePage"
+             Title="Add New Recipe">
+    
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            
+            <Frame BorderColor="LightGray" 
+                   CornerRadius="8" 
+                   Padding="0"
+                   HeightRequest="200">
+                <Grid>
+                    <Image x:Name="RecipeImage"
+                           Source="placeholder_recipe.png"
+                           Aspect="AspectFill"/>
+                    <Button Text="Add Photo"
+                            BackgroundColor="#80000000"
+                            TextColor="White"
+                            VerticalOptions="End"
+                            Margin="10"
+                            Clicked="OnAddPhotoClicked"/>
+                </Grid>
+            </Frame>
+            
+            <VerticalStackLayout Spacing="3">
+                <Label Text="* denotes required input"/>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Recipe Name *" 
+                       FontAttributes="Bold"/>
+                <Entry x:Name="NameEntry"
+                       Placeholder="e.g., Chocolate Chip Cookies"/>
+            </VerticalStackLayout>
+            
+            <VerticalStackLayout Spacing="5">
+                <Label FontAttributes="Bold" Text="Category *" />
+                <Entry 
+                    x:Name="CategoryEntry" 
+                    Placeholder="e.g., Breakfast, Dessert, Italian" />
+            </VerticalStackLayout>
+            
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Description *" 
+                       FontAttributes="Bold"/>
+                <Editor x:Name="DescriptionEditor"
+                        Placeholder="Brief description of the recipe"
+                        HeightRequest="80"/>
+            </VerticalStackLayout>
+            
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                <VerticalStackLayout Grid.Column="0" Spacing="5">
+                    <Label Text="Prep Time (min) *" 
+                           FontAttributes="Bold"/>
+                    <Entry x:Name="PrepTimeEntry"
+                           Keyboard="Numeric"
+                           Placeholder="25"/>
+                </VerticalStackLayout>
+                
+                <VerticalStackLayout Grid.Column="1" Spacing="5">
+                    <Label Text="Cook Time (min) *" 
+                           FontAttributes="Bold"/>
+                    <Entry x:Name="CookTimeEntry"
+                           Keyboard="Numeric"
+                           Placeholder="15"/>
+                </VerticalStackLayout>
+            </Grid>
+            
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Ingredients *" 
+                       FontAttributes="Bold"/>
+                <Frame BorderColor="LightGray" 
+                       CornerRadius="8" 
+                       Padding="10">
+                    <VerticalStackLayout x:Name="IngredientsContainer" 
+                                         Spacing="10">
+                    </VerticalStackLayout>
+                </Frame>
+                <Button Text="Add Ingredient"
+                        BackgroundColor="White"
+                        TextColor="Black"
+                        BorderColor="DimGray"
+                        BorderWidth="1"
+                        Clicked="OnAddIngredientClicked"/>
+            </VerticalStackLayout>
+            
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Instructions *" 
+                       FontAttributes="Bold"/>
+                <Frame BorderColor="LightGray" 
+                       CornerRadius="8" 
+                       Padding="10">
+                    <VerticalStackLayout x:Name="InstructionsContainer" 
+                                         Spacing="10">
+                    </VerticalStackLayout>
+                </Frame>
+                <Button Text="Add Step"
+                        BackgroundColor="White"
+                        TextColor="Black"
+                        BorderColor="DimGray"
+                        BorderWidth="1"
+                        Clicked="OnAddInstructionClicked"/>
+            </VerticalStackLayout>
+            
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Equipment Required" 
+                       FontAttributes="Bold"/>
+                <Frame BorderColor="LightGray" 
+                       CornerRadius="8" 
+                       Padding="10">
+                    <VerticalStackLayout x:Name="EquipmentContainer" 
+                                         Spacing="10">
+                    </VerticalStackLayout>
+                </Frame>
+                <Button Text="Add Equipment"
+                        BackgroundColor="White"
+                        TextColor="Black"
+                        BorderColor="DimGray"
+                        BorderWidth="1"
+                        Clicked="OnAddEquipmentClicked"/>
+            </VerticalStackLayout>
+            
+            <Grid ColumnDefinitions="*,*" 
+                  ColumnSpacing="10" 
+                  Margin="0,20,0,0">
+                <Button Grid.Column="0"
+                        Text="Cancel"
+                        BackgroundColor="Gray"
+                        TextColor="White"
+                        Clicked="OnCancelClicked"/>
+                <Button Grid.Column="1"
+                        Text="Save Recipe"
+                        BackgroundColor="#2196F3"
+                        TextColor="White"
+                        Clicked="OnSaveClicked"/>
+            </Grid>
+            
+        </VerticalStackLayout>
+    </ScrollView>
+    
+</ContentPage>

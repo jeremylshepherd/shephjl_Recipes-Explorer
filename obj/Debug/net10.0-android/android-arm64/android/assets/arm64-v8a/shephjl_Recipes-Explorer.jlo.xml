@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc64505d80906693a593" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="shephjl_Recipes_Explorer.MainActivity, shephjl_Recipes-Explorer">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc64505d80906693a593" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="shephjl_Recipes_Explorer.MainApplication, shephjl_Recipes-Explorer" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="shephjl_Recipes-Explorer" module-name="shephjl_Recipes-Explorer.dll">
+    <type assembly-qualified-name="shephjl_Recipes_Explorer.MainActivity, shephjl_Recipes-Explorer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="shephjl_recipes_explorer.MainActivity" java-key="crc64505d80906693a593.MainActivity" managed-key="shephjl_Recipes_Explorer.MainActivity" partial-assembly-qualified-name="shephjl_Recipes_Explorer.MainActivity, shephjl_Recipes-Explorer" />
+    <type assembly-qualified-name="shephjl_Recipes_Explorer.MainApplication, shephjl_Recipes-Explorer, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="shephjl_recipes_explorer.MainApplication" java-key="crc64505d80906693a593.MainApplication" managed-key="shephjl_Recipes_Explorer.MainApplication" partial-assembly-qualified-name="shephjl_Recipes_Explorer.MainApplication, shephjl_Recipes-Explorer" />
+  </acw-types>
+</api>

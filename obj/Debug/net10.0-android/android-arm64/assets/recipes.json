@@ -1,0 +1,341 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-4a5b-8c9d-0e1f2a3b4c5d",
+    "name": "Avocado Toast with Egg",
+    "category": "Breakfast",
+    "description": "Creamy avocado spread on toasted bread topped with a perfectly cooked egg",
+    "ingredients": [
+      {
+        "unit": "whole",
+        "amount": 1,
+        "ingredientName": "ripe avocado"
+      },
+      {
+        "unit": "slices",
+        "amount": 2,
+        "ingredientName": "sourdough bread"
+      },
+      {
+        "unit": "whole",
+        "amount": 1,
+        "ingredientName": "egg"
+      },
+      {
+        "unit": "tablespoon",
+        "amount": 1,
+        "ingredientName": "olive oil"
+      },
+      {
+        "unit": "pinch",
+        "amount": 1,
+        "ingredientName": "salt"
+      },
+      {
+        "unit": "pinch",
+        "amount": 1,
+        "ingredientName": "black pepper"
+      },
+      {
+        "unit": "pinch",
+        "amount": 1,
+        "ingredientName": "red pepper flakes"
+      }
+    ],
+    "instructions": [
+      "Toast the sourdough bread until golden brown",
+      "Mash the avocado in a bowl with salt and pepper",
+      "Heat olive oil in a pan over medium heat",
+      "Fry the egg to your preference (sunny-side up recommended)",
+      "Spread mashed avocado on toasted bread",
+      "Top with the fried egg and sprinkle with red pepper flakes"
+    ],
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 5,
+    "equipmentRequired": ["Toaster", "Frying pan", "Bowl", "Fork"],
+    "image": "Resources/Images/avocado_toast_with_egg.jpg"
+  },
+  {
+    "id": "f6e5d4c3-b2a1-4f5e-9d8c-7b6a5e4d3c2b",
+    "name": "Prickly Pear Margarita",
+    "category": "Cocktail",
+    "description": "A vibrant and refreshing twist on the classic margarita with sweet prickly pear",
+    "ingredients": [
+      {
+        "unit": "oz",
+        "amount": 2,
+        "ingredientName": "silver tequila"
+      },
+      {
+        "unit": "oz",
+        "amount": 1,
+        "ingredientName": "lime juice"
+      },
+      {
+        "unit": "oz",
+        "amount": 1,
+        "ingredientName": "prickly pear syrup"
+      },
+      {
+        "unit": "oz",
+        "amount": 0.5,
+        "ingredientName": "orange liqueur"
+      },
+      {
+        "unit": "cup",
+        "amount": 1,
+        "ingredientName": "ice"
+      },
+      {
+        "unit": "tablespoon",
+        "amount": 1,
+        "ingredientName": "coarse salt for rim"
+      },
+      {
+        "unit": "slice",
+        "amount": 1,
+        "ingredientName": "lime wedge for garnish"
+      }
+    ],
+    "instructions": [
+      "Rim the glass with lime juice and dip in coarse salt",
+      "Add tequila, lime juice, prickly pear syrup, and orange liqueur to a shaker",
+      "Fill shaker with ice and shake vigorously for 15 seconds",
+      "Strain into the prepared glass over fresh ice",
+      "Garnish with a lime wedge"
+    ],
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 0,
+    "equipmentRequired": ["Cocktail shaker", "Margarita glass", "Strainer"],
+    "image": "Resources/Images/cocktail.jpg"
+  },
+  {
+    "id": "1a2b3c4d-5e6f-4g7h-8i9j-0k1l2m3n4o5p",
+    "name": "French Toast",
+    "category": "Breakfast",
+    "description": "Classic breakfast favorite with crispy edges and a custardy center",
+    "ingredients": [
+      {
+        "unit": "slices",
+        "amount": 4,
+        "ingredientName": "thick-cut bread"
+      },
+      {
+        "unit": "whole",
+        "amount": 3,
+        "ingredientName": "eggs"
+      },
+      {
+        "unit": "cup",
+        "amount": 0.5,
+        "ingredientName": "milk"
+      },
+      {
+        "unit": "teaspoon",
+        "amount": 1,
+        "ingredientName": "vanilla extract"
+      },
+      {
+        "unit": "teaspoon",
+        "amount": 0.5,
+        "ingredientName": "cinnamon"
+      },
+      {
+        "unit": "tablespoon",
+        "amount": 2,
+        "ingredientName": "butter"
+      },
+      {
+        "unit": "tablespoon",
+        "amount": 2,
+        "ingredientName": "maple syrup"
+      }
+    ],
+    "instructions": [
+      "Whisk together eggs, milk, vanilla, and cinnamon in a shallow bowl",
+      "Heat butter in a large skillet over medium heat",
+      "Dip each bread slice in egg mixture, coating both sides",
+      "Cook bread slices 2-3 minutes per side until golden brown",
+      "Serve hot with maple syrup and fresh berries"
+    ],
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 10,
+    "equipmentRequired": ["Large skillet", "Shallow bowl", "Whisk", "Spatula"],
+    "image": "Resources/Images/french_toast.jpg"
+  },
+  {
+    "id": "9z8y7x6w-5v4u-3t2s-1r0q-9p8o7n6m5l4k",
+    "name": "Margherita Pizza",
+    "category": "Italian",
+    "description": "Traditional Italian pizza with fresh mozzarella, tomatoes, and basil",
+    "ingredients": [
+      {
+        "unit": "whole",
+        "amount": 1,
+        "ingredientName": "pizza dough ball"
+      },
+      {
+        "unit": "cup",
+        "amount": 0.5,
+        "ingredientName": "tomato sauce"
+      },
+      {
+        "unit": "oz",
+        "amount": 8,
+        "ingredientName": "fresh mozzarella"
+      },
+      {
+        "unit": "leaves",
+        "amount": 10,
+        "ingredientName": "fresh basil"
+      },
+      {
+        "unit": "tablespoon",
+        "amount": 2,
+        "ingredientName": "olive oil"
+      },
+      {
+        "unit": "pinch",
+        "amount": 1,
+        "ingredientName": "salt"
+      },
+      {
+        "unit": "cloves",
+        "amount": 2,
+        "ingredientName": "garlic, minced"
+      }
+    ],
+    "instructions": [
+      "Preheat oven to 475°F with pizza stone if available",
+      "Roll out pizza dough into a 12-inch circle",
+      "Spread tomato sauce evenly over dough, leaving 1-inch border",
+      "Tear mozzarella into pieces and distribute over sauce",
+      "Drizzle with olive oil and sprinkle with garlic and salt",
+      "Bake for 12-15 minutes until crust is golden and cheese is bubbly",
+      "Top with fresh basil leaves immediately after removing from oven"
+    ],
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 15,
+    "equipmentRequired": ["Oven", "Pizza stone or baking sheet", "Rolling pin"],
+    "image": "Resources/Images/pizza.jpg"
+  },
+  {
+    "id": "6m7n8o9p-0q1r-2s3t-4u5v-6w7x8y9z0a1b",
+    "name": "Steak with Pomme Frites",
+    "category": "Dinner",
+    "description": "Perfectly seared steak served with crispy hand-cut french fries",
+    "ingredients": [
+      {
+        "unit": "lb",
+        "amount": 1,
+        "ingredientName": "ribeye or sirloin steak"
+      },
+      {
+        "unit": "large",
+        "amount": 3,
+        "ingredientName": "russet potatoes"
+      },
+      {
+        "unit": "tablespoon",
+        "amount": 2,
+        "ingredientName": "olive oil"
+      },
+      {
+        "unit": "tablespoon",
+        "amount": 2,
+        "ingredientName": "butter"
+      },
+      {
+        "unit": "teaspoon",
+        "amount": 1,
+        "ingredientName": "salt"
+      },
+      {
+        "unit": "teaspoon",
+        "amount": 0.5,
+        "ingredientName": "black pepper"
+      },
+      {
+        "unit": "cups",
+        "amount": 4,
+        "ingredientName": "vegetable oil for frying"
+      },
+      {
+        "unit": "cloves",
+        "amount": 2,
+        "ingredientName": "garlic"
+      },
+      {
+        "unit": "sprigs",
+        "amount": 2,
+        "ingredientName": "fresh thyme"
+      }
+    ],
+    "instructions": [
+      "Cut potatoes into 1/4-inch strips and soak in cold water for 30 minutes",
+      "Heat vegetable oil to 325°F in a deep pot",
+      "Fry potatoes in batches for 5 minutes, remove and drain",
+      "Season steak generously with salt and pepper on both sides",
+      "Heat olive oil in a cast iron skillet over high heat",
+      "Sear steak 3-4 minutes per side for medium-rare",
+      "Add butter, garlic, and thyme to pan, baste steak for 1 minute",
+      "Remove steak and let rest for 5 minutes",
+      "Increase oil temperature to 375°F and fry potatoes again until crispy, 2-3 minutes",
+      "Season frites with salt and serve alongside sliced steak"
+    ],
+    "prepTimeMinutes": 40,
+    "cookTimeMinutes": 20,
+    "equipmentRequired": ["Cast iron skillet", "Deep pot or fryer", "Thermometer", "Tongs"],
+    "image": "Resources/Images/steak_pomme_frites.jpg"
+  },
+  {
+    "id": "c2d3e4f5-g6h7-i8j9-k0l1-m2n3o4p5q6r7",
+    "name": "Strawberry Protein Ice Cream",
+    "category": "Dessert",
+    "description": "Healthy and creamy protein-packed ice cream made with fresh strawberries",
+    "ingredients": [
+      {
+        "unit": "cups",
+        "amount": 2,
+        "ingredientName": "frozen strawberries"
+      },
+      {
+        "unit": "scoop",
+        "amount": 1,
+        "ingredientName": "vanilla protein powder"
+      },
+      {
+        "unit": "cup",
+        "amount": 0.5,
+        "ingredientName": "unsweetened almond milk"
+      },
+      {
+        "unit": "tablespoon",
+        "amount": 2,
+        "ingredientName": "honey or maple syrup"
+      },
+      {
+        "unit": "teaspoon",
+        "amount": 0.5,
+        "ingredientName": "vanilla extract"
+      },
+      {
+        "unit": "pinch",
+        "amount": 1,
+        "ingredientName": "salt"
+      }
+    ],
+    "instructions": [
+      "Add frozen strawberries, protein powder, almond milk, sweetener, vanilla, and salt to blender",
+      "Blend on high until smooth and creamy, scraping down sides as needed",
+      "Pour mixture into Ninja Creami pint container",
+      "Freeze for 24 hours until completely solid",
+      "Process in Ninja Creami on ice cream setting",
+      "If needed, add a splash of milk and re-spin for creamier texture",
+      "Serve immediately or store in freezer"
+    ],
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 0,
+    "equipmentRequired": ["Ninja Creami", "Blender", "Ninja Creami pint container"],
+    "image": "Resources/Images/strawberry_ice_cream.jpg"
+  }
+]
